@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farshore Travel | Home</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="index.html">Farshore</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="search-form" role="search">
+      <input id="search-input" type="search" aria-label="Search destinations" placeholder="Try beach, temple or Japan">
+      <button type="submit">Search</button>
+      <button type="button" class="quiet" id="clear-button">Clear</button>
+    </form>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Find the place you keep picturing</h1>
+      <p>Search for a beach, a temple, a country or a city. Farshore shows you where to go, what it looks like and what time it is there right now.</p>
+      <a class="button" href="contact.html">Book Now</a>
+      <p class="photo-note">Whitehaven Beach, Australia. <a href="https://commons.wikimedia.org/wiki/File:Whitehaven_Beach,_Whitsunday_Island,_Queensland.jpg">Photo by Slug69, CC BY-SA 2.0</a></p>
+    </section>
+
+    <section class="results" id="results" aria-live="polite" hidden>
+      <h2 id="results-title"></h2>
+      <div class="grid" id="results-grid"></div>
+    </section>
+  </main>
+
+  <footer><p>Farshore is a fictional travel company made for a course project.</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

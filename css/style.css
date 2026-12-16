@@ -1,0 +1,131 @@
+:root {
+  --harbor: #10283b;
+  --lagoon: #0d6b70;
+  --foam: #eef4f3;
+  --paper: #ffffff;
+  --marigold: #f4ab33;
+  --slate: #4c6273;
+  --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --body: "Figtree", "Segoe UI", sans-serif;
+  --gutter: clamp(1.25rem, 5vw, 4.5rem);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 1.0625rem/1.6 var(--body);
+  color: var(--harbor);
+  background: var(--foam);
+}
+img { display: block; max-width: 100%; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0 0 .6rem; }
+h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); letter-spacing: -.02em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.25rem); }
+h3 { font-size: 1.3rem; }
+p { margin: 0 0 1rem; max-width: 65ch; }
+a { color: var(--lagoon); }
+:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+/* Navigation */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2.5rem;
+  padding: 1rem var(--gutter);
+  background: var(--harbor);
+  color: var(--paper);
+}
+.logo {
+  font: 800 1.5rem var(--display);
+  color: var(--paper);
+  text-decoration: none;
+}
+.nav ul { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.nav ul a {
+  color: var(--paper);
+  text-decoration: none;
+  padding: .25rem 0;
+  border-bottom: 3px solid transparent;
+}
+.nav ul a:hover, .nav ul a[aria-current="page"] { border-color: var(--marigold); }
+.search { display: flex; gap: .5rem; margin-left: auto; }
+input, textarea, button, .button { font: inherit; border-radius: 6px; }
+input, textarea { padding: .6rem .8rem; border: 1px solid #a9bbc2; background: var(--paper); color: var(--harbor); }
+.search input { width: 18rem; min-width: 0; }
+button, .button {
+  display: inline-block;
+  padding: .6rem 1.2rem;
+  border: 2px solid var(--marigold);
+  background: var(--marigold);
+  color: var(--harbor);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+button:hover, .button:hover { filter: brightness(1.07); }
+.quiet { background: transparent; color: inherit; border-color: currentColor; }
+
+/* Home */
+.hero {
+  min-height: min(72vh, 40rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 3rem var(--gutter);
+  color: var(--paper);
+  background:
+    linear-gradient(to top, rgba(16, 40, 59, .92), rgba(16, 40, 59, .15) 75%),
+    url("https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Whitehaven_Beach%2C_Whitsunday_Island%2C_Queensland.jpg/960px-Whitehaven_Beach%2C_Whitsunday_Island%2C_Queensland.jpg") center / cover;
+}
+.hero h1 { max-width: 14ch; }
+.hero p { font-size: 1.2rem; }
+.hero .button { align-self: flex-start; }
+.photo-note { font-size: .8rem; margin: 1.5rem 0 0; }
+.photo-note a { color: var(--paper); }
+
+/* Search results */
+.results { padding: 3rem var(--gutter) 4rem; scroll-margin-top: 1rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr)); gap: 1.75rem; }
+.place { background: var(--paper); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+.place img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: #cfdcda; }
+.place-body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; }
+.clock { margin-top: auto; padding-top: .9rem; border-top: 2px solid var(--foam); color: var(--slate); }
+.clock time { display: block; font: 700 1.9rem var(--display); color: var(--lagoon); font-variant-numeric: tabular-nums; }
+.credit { font-size: .75rem; color: var(--slate); margin: .5rem 0 0; }
+
+/* About and Contact */
+.page-head { background: var(--lagoon); color: var(--paper); padding: 3rem var(--gutter); }
+.section { padding: 3rem var(--gutter); }
+.section:nth-of-type(even) { background: var(--paper); }
+.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 2rem; }
+.initials {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: .75rem;
+  background: var(--harbor);
+  color: var(--marigold);
+  font: 700 1.4rem var(--display);
+}
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1.5rem; border-left: 3px solid var(--marigold); }
+.timeline li { margin-bottom: 1.25rem; }
+.timeline strong { display: block; font: 700 1.3rem var(--display); }
+iframe { width: 100%; height: 14rem; border: 0; border-radius: 10px; }
+.contact-form { display: grid; gap: .4rem; max-width: 34rem; }
+.contact-form label { font-weight: 600; margin-top: .6rem; }
+.contact-form button { justify-self: start; margin-top: 1rem; }
+.status { margin-top: 1rem; font-weight: 600; color: var(--lagoon); }
+
+footer { padding: 2rem var(--gutter); background: var(--harbor); color: var(--paper); font-size: .9rem; }
+footer p { margin: 0; }
+
+@media (max-width: 760px) {
+  .search { margin-left: 0; width: 100%; flex-wrap: wrap; }
+  .search input { flex: 1 1 100%; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

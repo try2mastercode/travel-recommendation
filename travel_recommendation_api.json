@@ -1,0 +1,124 @@
+{
+  "beaches": [
+    {
+      "name": "Copacabana, Brazil",
+      "description": "Four kilometres of city beach in Rio, with a wave-patterned promenade, food stalls and mountain views.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg/960px-Praia_de_Copacabana_-_Rio_de_Janeiro%2C_Brasil.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Praia_de_Copacabana_-_Rio_de_Janeiro,_Brasil.jpg",
+      "credit": "bisonlux, CC BY 2.0",
+      "timeZone": "America/Sao_Paulo"
+    },
+    {
+      "name": "Anse Source d'Argent, Seychelles",
+      "description": "Shallow, clear water and tall granite boulders on the small island of La Digue.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/La_Digue_asv2024-10_img22_Union_Estate.jpg/960px-La_Digue_asv2024-10_img22_Union_Estate.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Digue_asv2024-10_img22_Union_Estate.jpg",
+      "credit": "A.Savin, Free Art License",
+      "timeZone": "Indian/Mahe"
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "description": "A twelfth-century temple complex built for Vishnu and later used for Buddhist worship. Arrive for sunrise.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Angkor_Wat.jpg",
+      "credit": "Bjørn Christian Tørrissen, CC BY-SA 4.0",
+      "timeZone": "Asia/Phnom_Penh"
+    },
+    {
+      "name": "Meenakshi Temple, India",
+      "description": "A historic temple in Madurai dedicated to Meenakshi, known for its towering, brightly painted gateways.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg/960px-An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+      "credit": "எஸ்ஸார், CC BY 3.0",
+      "timeZone": "Asia/Kolkata"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "description": "The Opera House, the Harbour Bridge and ferries that double as sightseeing tours.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg/960px-Sydney_Opera_House_and_Harbour_Bridge_Dusk_%282%29_2019-06-21.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+          "credit": "Benh LIEU SONG, CC BY-SA 4.0",
+          "timeZone": "Australia/Sydney"
+        },
+        {
+          "name": "Melbourne, Australia",
+          "description": "Laneway cafés, street art, live sport and a busy arts calendar.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Melbourne_skyline_sor.jpg/960px-Melbourne_skyline_sor.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg",
+          "credit": "Melbpal, CC BY-SA 4.0",
+          "timeZone": "Australia/Melbourne"
+        }
+      ]
+    },
+    {
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "description": "Neon districts, quiet shrines and some of the best food in the world.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Skyscrapers_of_Shinjuku_2009_January.jpg/960px-Skyscrapers_of_Shinjuku_2009_January.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+          "credit": "Morio, CC BY-SA 3.0",
+          "timeZone": "Asia/Tokyo"
+        },
+        {
+          "name": "Kyoto, Japan",
+          "description": "Wooden temples such as Kiyomizu-dera, tea houses and gardens.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg/960px-Kiyomizu-dera%2C_Kyoto%2C_November_2016_-02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg",
+          "credit": "Martin Falbisoner, CC BY-SA 4.0",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "description": "Sugarloaf Mountain, Christ the Redeemer and beaches inside the city.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cidade_Maravilhosa.jpg/960px-Cidade_Maravilhosa.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cidade_Maravilhosa.jpg",
+          "credit": "Rafael Rabello de Barros, CC BY-SA 3.0",
+          "timeZone": "America/Sao_Paulo"
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "description": "Museums, markets and restaurants along and around Avenida Paulista.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg/960px-Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_de_la_Avenida_Paulista_de_S%C3%A3o_Paulo_02.jpg",
+          "credit": "ProtoplasmaKid, CC BY-SA 4.0",
+          "timeZone": "America/Sao_Paulo"
+        }
+      ]
+    },
+    {
+      "name": "Canada",
+      "cities": [
+        {
+          "name": "Toronto, Canada",
+          "description": "The CN Tower, the islands on Lake Ontario and neighbourhoods full of world food.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg/960px-Toronto_Skyline_from_Snake_Island%2C_September_11_2026_%2801%29.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg",
+          "credit": "Dillan Payne, CC BY-SA 4.0",
+          "timeZone": "America/Toronto"
+        },
+        {
+          "name": "Vancouver, Canada",
+          "description": "Ocean, forest and mountains within reach of downtown, with Stanley Park next door.",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Skyline_of_Vancouver%2C_Canada.jpg/960px-Skyline_of_Vancouver%2C_Canada.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_Canada.jpg",
+          "credit": "Quintin Soloviev, CC BY 4.0",
+          "timeZone": "America/Vancouver"
+        }
+      ]
+    }
+  ]
+}
